@@ -11,7 +11,7 @@
 
 **Email**: <a href="mailto:tanyang.august@gmail.com">tanyang.august@gmail.com</a> ; **Website**: https://tyang816.github.io/
 
-**Open-source Platform**: https://venusfactory.bio/ & **Official Platform**: https://matvenus.com/
+**Open-source Platform**: https://venusfactory.bio/ & **Official Platform**: https://matvenus.com/ & **TCM Hub**: https://tcmlm.cn/
 
 ## 🎈 Seleted Papers
 - **Tan Y**, Gou W, Zhong B, et al. [VenusX: Unlocking Fine-Grained Functional Understanding of Proteins](https://openreview.net/forum?id=zcmL592XRG). *ICLR*, 2026.
