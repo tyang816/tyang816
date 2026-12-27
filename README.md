@@ -9,7 +9,7 @@
 
 **Biology Research**: Directed Evolution, Function Prediction, Binder Design
 
-**Email**: <a href="mailto:tanyang.august@gmail.com">tanyang.august@gmail.com</a> ; **Website**: https://tyang816.github.io/
+**Email**: <a href="mailto:tanyang.august@gmail.com">tanyang.august@gmail.com</a> ; **Website**: https://tanyang.me/
 
 **Open-source Platform**: https://venusfactory.bio/ & **Official Platform**: https://matvenus.com/ & **TCM Hub**: https://tcmlm.cn/
 
