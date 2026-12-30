@@ -6,6 +6,13 @@ AI4Protein/ProSST-2048
 AI4Protein/ProSST-4096
 AI4Protein/ProSST-Foldseek
 AI4Protein/ProSST-DSSP
+AI4Protein/ProSST-NO_P2R
+AI4Protein/ProSST-NO_R2P
+AI4Protein/ProSST-NO_R2S
+AI4Protein/ProSST-NO_S2R
+AI4Protein/ProSSTX-2048
+AI4Protein/ProSSTX-2048-1
+AI4Protein/ProSSTX-2048-2
 AI4Protein/deep_unigram_50
 AI4Protein/deep_unigram_100
 AI4Protein/deep_unigram_200
@@ -24,3 +31,4 @@ AI4Protein/deep_base
 AI4Protein/ProPrime_650M
 AI4Protein/Prime_690M
 AI4Protein/ProPrime_650M_OGT_Prediction
+AI4Protein/VenusFactory2-ckpts
