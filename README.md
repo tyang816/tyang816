@@ -1,9 +1,9 @@
 # Hi, I'm Yang Tan 👋
 
-![Total Stars](https://img.shields.io/badge/Stars-1%2C341-blue?logo=github&style=flat-square) <!-- 🔄 stars -->
+![Total Stars](https://img.shields.io/badge/Stars-1%2C342-blue?logo=github&style=flat-square) <!-- 🔄 stars -->
 ![Total Forks](https://img.shields.io/badge/Forks-169-blue?logo=github&style=flat-square) <!-- 🔄 forks -->
-![Model Downloads](https://img.shields.io/badge/Model%20Downloads-404.3k-orange?logo=huggingface&style=flat-square) <!-- 🔄 total_hf_models -->
-![Dataset Downloads](https://img.shields.io/badge/Dataset%20Downloads-190k-orange?logo=huggingface&style=flat-square) <!-- 🔄 total_hf_datasets -->
+![Model Downloads](https://img.shields.io/badge/Model%20Downloads-404.5k-orange?logo=huggingface&style=flat-square) <!-- 🔄 total_hf_models -->
+![Dataset Downloads](https://img.shields.io/badge/Dataset%20Downloads-190.7k-orange?logo=huggingface&style=flat-square) <!-- 🔄 total_hf_datasets -->
 
 **AI Research**: Large Language Models, Graph Neural Networks
 
